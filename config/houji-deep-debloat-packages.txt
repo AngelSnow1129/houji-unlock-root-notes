@@ -1,0 +1,60 @@
+# 遥测、广告、诊断与推广
+com.mobiletools.systemhelper
+com.miui.analytics
+com.miui.systemAdSolution
+com.miui.contentcatcher
+com.miui.uireporter
+com.miui.bugreport
+com.miui.misightservice
+com.xiaomi.joyose
+com.qualcomm.qti.devicestatisticsservice
+com.xiaomi.registration
+com.xiaomi.simactivate.service
+com.xiaomi.security.onetrack
+com.xiaomi.ab
+com.xiaomi.ugd
+com.xiaomi.aireco
+com.miui.personalassistant
+com.miui.hybrid
+com.miui.cleanmaster
+com.miui.huanji
+com.miui.miservice
+# 视频、音乐、游戏、商城、主题与浏览器
+com.miui.video
+com.miui.player
+com.xiaomi.gamecenter
+com.xiaomi.gamecenter.sdk.service
+com.xiaomi.tinygame
+com.xiaomi.shop
+com.xiaomi.youpin
+com.xiaomi.vipaccount
+com.xiaomi.market
+com.miui.themestore
+com.android.browser
+# 小爱与语音助手
+com.miui.voiceassist
+com.miui.voiceassistProxy
+com.miui.voicetrigger
+com.xiaomi.xaee
+com.xiaomi.mibrain.speech
+com.xiaomi.aiasst.service
+com.xiaomi.aiasst.vision
+# 小米账号、云服务与查找设备
+com.xiaomi.account
+com.xiaomi.xmsf
+com.xiaomi.xmsfkeeper
+com.miui.cloudservice
+com.miui.cloudbackup
+com.miui.micloudsync
+com.miui.newmidrive
+com.xiaomi.micloud.sdk
+com.xiaomi.finddevice
+com.miui.findmy
+# 米联、投屏与跨设备互联
+com.miui.mishare.connectivity
+com.xiaomi.mi_connect_service
+com.xiaomi.continuity.sdkapp
+com.xiaomi.mirror
+com.miui.carlink
+# OTA（若仍存在则移除）
+com.android.updater

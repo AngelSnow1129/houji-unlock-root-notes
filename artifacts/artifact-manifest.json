@@ -107,6 +107,17 @@
       "sha256": "3897e4af06a50a9702009068fc3f17cf1b0a4844407367ecab9dc7df19676154"
     },
     {
+      "id": "google-play-store-54-9-11",
+      "role": "完整 Google Play 商店，已作为 com.android.vending 更新安装",
+      "path": "E:/houji-debloat/gapps/play-54.9.11.apk",
+      "size": 85968639,
+      "md5": "4d65a5a02e2aa72d3eedcba42e71025a",
+      "sha256": "eb44a7b457e3e4e92b643fd9520f75e43b63b16da1dfedc1c21038dec466f14d",
+      "versionName": "54.9.11-34 [0] [PR] 1037598933",
+      "versionCode": 85491140,
+      "downloadPage": "https://m.cr173.com/x/1578985"
+    },
+    {
       "id": "ennea-boot-image",
       "role": "fastboot boot 临时加载的 Ennea 镜像，未写入 boot 分区",
       "path": "D:/download/Mi8g3-unlock-highversion-windows-auto-release/Mi8g3-unlock-highversion-windows-auto-release/8650-Ennea.img",
