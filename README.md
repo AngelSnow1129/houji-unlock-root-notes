@@ -17,7 +17,7 @@
 | AVB / SELinux | `veritymode=enforcing`，SELinux `Enforcing` |
 | Root | Magisk `31.1:MAGISK:R`，版本代码 `31100` |
 | Root 验证 | `su -c id` 返回 `uid=0(root)`，上下文 `u:r:magisk:s0` |
-| 深度精简 | 53 个当前用户包已卸载，可用 `install-existing` 恢复 |
+| 深度精简 | 两轮共执行 88 个当前用户包卸载，可用 `install-existing` 恢复 |
 | OTA | `com.android.updater` 已不在当前用户，自动更新设置已限制 |
 | Google 服务 | GMS、GSF 已启用；Play 商店更新至 `54.9.11-34`，可启动并进入账号登录流程 |
 | 数据 | 已在解锁和官方线刷过程中清除 |
@@ -43,7 +43,8 @@
 - [07：证据摘录](docs/07-evidence.md)
 - [08：深度精简、OTA 限制与 Google 服务](docs/08-debloat-google.md)
 - [制品清单与哈希](artifacts/artifact-manifest.json)
-- [深度精简包清单](config/houji-deep-debloat-packages.txt)
+- [第一轮深度精简包清单](config/houji-deep-debloat-packages.txt)
+- [第二轮桌面应用清理清单](config/houji-second-cleanup-packages.txt)
 
 ## 快速验证
 

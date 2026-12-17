@@ -1,0 +1,39 @@
+# 小米附加工具
+com.miui.notes
+com.miui.weather2
+com.miui.compass
+com.miui.calculator
+com.android.soundrecorder
+com.miui.screenrecorder
+com.xiaomi.scanner
+com.duokan.phone.remotecontroller
+com.miui.fm
+com.miui.virtualsim
+com.miui.mediaeditor
+com.mfashiongallery.emag
+# 影音小说资讯
+com.qiyi.video
+com.hunantv.imgo.activity
+com.smile.gifmaker
+com.ss.android.ugc.aweme
+tv.danmaku.bili
+com.sina.weibo
+com.ss.android.article.news
+com.baidu.searchbox
+com.UCMobile
+com.dragon.read
+com.phoenix.read
+com.xs.fm
+com.duokan.reader
+# 购物生活旅行
+com.taobao.taobao
+com.taobao.idlefish
+com.xunmeng.pinduoduo
+com.xingin.xhs
+com.dianping.v1
+com.tongcheng.android
+com.alibaba.wireless
+# 健康家居邮箱
+com.mi.health
+com.xiaomi.smarthome
+com.android.email

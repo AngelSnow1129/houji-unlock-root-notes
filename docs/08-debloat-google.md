@@ -234,7 +234,74 @@ Play 商店进程正常启动，随后进入 GMS 的 Google 账号添加流程�
 
 联系人、日历的 Google 同步适配器 `com.google.android.syncadapters.contacts` 和 `com.google.android.syncadapters.calendar` 本次未安装；GMS 已内置 Google 账号认证服务。
 
-## 8. 验证结果
+## 8. 第二轮桌面应用清理
+
+在用户确认“小米附加工具、影音小说资讯、购物生活旅行、健康家居邮箱”四类后，又卸载了 35 个仍带桌面图标的应用。清单见：
+
+[config/houji-second-cleanup-packages.txt](../config/houji-second-cleanup-packages.txt)
+
+### 小米附加工具
+
+```text
+com.miui.notes
+com.miui.weather2
+com.miui.compass
+com.miui.calculator
+com.android.soundrecorder
+com.miui.screenrecorder
+com.xiaomi.scanner
+com.duokan.phone.remotecontroller
+com.miui.fm
+com.miui.virtualsim
+com.miui.mediaeditor
+com.mfashiongallery.emag
+```
+
+### 影音、小说、资讯
+
+```text
+com.qiyi.video
+com.hunantv.imgo.activity
+com.smile.gifmaker
+com.ss.android.ugc.aweme
+tv.danmaku.bili
+com.sina.weibo
+com.ss.android.article.news
+com.baidu.searchbox
+com.UCMobile
+com.dragon.read
+com.phoenix.read
+com.xs.fm
+com.duokan.reader
+```
+
+### 购物、生活、旅行
+
+```text
+com.taobao.taobao
+com.taobao.idlefish
+com.xunmeng.pinduoduo
+com.xingin.xhs
+com.dianping.v1
+com.tongcheng.android
+com.alibaba.wireless
+```
+
+### 健康、家居、邮箱
+
+```text
+com.mi.health
+com.xiaomi.smarthome
+com.android.email
+```
+
+以上 35 项均返回 `Success`。清理前后包数量为 `375 → 340`，恰好减少 35 个，没有新增包。
+
+保留的桌面入口包括：电话/联系人、短信、相机、小米相册、文件管理、设置、日历、时钟、下载、地图、支付宝、钱包、夸克、Play 商店、手机管家，以及 Termux、Shizuku、Magisk 和 dsh_app。
+
+`com.android.gallery3d` 不存在不代表相册异常；本机使用的是 `com.miui.gallery`，该包保留且桌面入口正常。
+
+## 9. 验证结果
 
 包集合前后对比：`427 → 374`，恰好减少 53 个目标包，没有新增包，也没有目标包仍留在当前用户列表。
 
@@ -264,15 +331,17 @@ Unable to get package info for com.miui.cloudservice; is package not installed?
 
 发生在云服务卸载过程中，是残留进程尝试初始化已移除包；之后该进程不存在，SystemUI、电话和桌面进程正常，没有发现持续崩溃。
 
-## 9. 恢复被移除的包
+## 10. 恢复被移除的包
 
 将仓库中的包清单和恢复脚本推送到手机：
 
 ```powershell
-adb push config\houji-deep-debloat-packages.txt /data/local/tmp/packages.txt
+adb push config\houji-deep-debloat-packages.txt /data/local/tmp/packages-round1.txt
+adb push config\houji-second-cleanup-packages.txt /data/local/tmp/packages-round2.txt
 adb push scripts\restore-packages.sh /data/local/tmp/restore-packages.sh
 adb shell chmod 755 /data/local/tmp/restore-packages.sh
-adb shell su -c 'sh /data/local/tmp/restore-packages.sh /data/local/tmp/packages.txt'
+adb shell su -c 'sh /data/local/tmp/restore-packages.sh /data/local/tmp/packages-round1.txt'
+adb shell su -c 'sh /data/local/tmp/restore-packages.sh /data/local/tmp/packages-round2.txt'
 ```
 
 脚本逐项执行：
