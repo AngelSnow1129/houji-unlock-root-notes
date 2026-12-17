@@ -1,0 +1,38 @@
+# 大体积镜像、固件和安装包不进入 Git
+*.img
+*.apk
+*.tgz
+*.tar
+*.tar.gz
+*.zip
+*.7z
+*.rar
+*.mbn
+*.elf
+*.bin
+*.fv
+
+# 下载分段与解包临时目录
+parts/
+tar-stage/
+extracted/
+apk-extract/
+patch-bin/
+
+# 原始日志可能含序列号、账号、网络地址或令牌
+*.log
+evidence/local-*
+*.tmp
+*.temp
+
+# 本地环境配置
+.env
+.env.*
+!.env.example
+
+# 编辑器和系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

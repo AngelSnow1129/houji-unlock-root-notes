@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "recordedDate": "2026-12-17",
+  "device": {
+    "codename": "houji",
+    "model": "23127PN0CC",
+    "region": "CN",
+    "build": "OS3.0.6.0.WNCCNXM",
+    "android": "16",
+    "slotAtCompletion": "a"
+  },
+  "hashAlgorithm": "SHA-256 unless a separate md5 field is provided",
+  "artifacts": [
+    {
+      "id": "official-rom-archive",
+      "role": "OS3.0.6.0.WNCCNXM 官方完整 Fastboot 包",
+      "path": "E:/houji-fastboot-OS306/houji_images_OS3.0.6.0.WNCCNXM_20260113.0000.00_16.0_cn_7b3a6eadf2.tgz",
+      "size": 9615098608,
+      "md5": "7b3a6eadf2eb12f196607f07a5a9ec61",
+      "sha256": "8280af016e80df30353a02b45dcc006e0f6e90a27271aad4af641f77871f6fa9",
+      "downloadUrl": "https://cdnorg.d.miui.com/OS3.0.6.0.WNCCNXM/houji_images_OS3.0.6.0.WNCCNXM_20260113.0000.00_16.0_cn_7b3a6eadf2.tgz"
+    },
+    {
+      "id": "official-flash-all",
+      "role": "官方完整恢复脚本，无上锁命令",
+      "path": "E:/houji-fastboot-OS306/extracted/houji_images_OS3.0.6.0.WNCCNXM_16.0/flash_all.bat",
+      "size": 5751,
+      "sha256": "c096053840b8331c77977d15b080f31b4bbcc4589f25968662904e3b8141e19d"
+    },
+    {
+      "id": "official-boot",
+      "role": "官方 boot.img，无 ramdisk",
+      "path": "E:/houji-fastboot-OS306/extracted/houji_images_OS3.0.6.0.WNCCNXM_16.0/images/boot.img",
+      "size": 100663296,
+      "sha256": "344844e04bb5315bd4bcff8d9ddc6dcf9f59980fe46a9c9337bc26ea2d81f415"
+    },
+    {
+      "id": "official-init-boot",
+      "role": "官方原版 init_boot.img，可用于卸载 Magisk",
+      "path": "E:/houji-fastboot-OS306/extracted/houji_images_OS3.0.6.0.WNCCNXM_16.0/images/init_boot.img",
+      "size": 8388608,
+      "sha256": "acbdca24c534a080476700c389c322f6855b6968117d23c3cbd622ea6f172e3b"
+    },
+    {
+      "id": "official-super",
+      "role": "官方 super.img",
+      "path": "E:/houji-fastboot-OS306/extracted/houji_images_OS3.0.6.0.WNCCNXM_16.0/images/super.img",
+      "size": 7967836076,
+      "sha256": "3191b576ea4a7926968500eb055178c1faa41a3f52a13def414a344c8faf08c3"
+    },
+    {
+      "id": "official-abl",
+      "role": "OS3.0.6.0 官方 ABL",
+      "path": "E:/houji-fastboot-OS306/extracted/houji_images_OS3.0.6.0.WNCCNXM_16.0/images/abl.elf",
+      "size": 307000,
+      "sha256": "be2b4086904f350c524d82513aed432dc504b55afb7b18ed1b690d00fe576615"
+    },
+    {
+      "id": "magisk-apk",
+      "role": "Magisk v31.1 官方稳定版 APK",
+      "path": "E:/houji-root-magisk/Magisk-v31.1.apk",
+      "size": 10679283,
+      "sha256": "89cefac0a318afa39fb3880c45c87b036c05bc1ebf02a7a715b7f8d7c26ac6e7",
+      "downloadUrl": "https://github.com/topjohnwu/Magisk/releases/download/v31.1/Magisk-v31.1.apk"
+    },
+    {
+      "id": "magisk-patched-init-boot-a",
+      "role": "已刷入 init_boot_a 的 Magisk 修补镜像",
+      "path": "E:/houji-root-magisk/magisk_patched_v31.1_init_boot_a.img",
+      "size": 8388608,
+      "sha256": "62e2ed7a019ed218bcb6c07be68e379b1925331cde2b698c33d3badfb0394dde"
+    },
+    {
+      "id": "engineering-abl",
+      "role": "解锁阶段使用的 Xiaomi14 工程 ABL",
+      "path": "D:/download/Mi8g3-unlock-highversion-windows-auto-release/Mi8g3-unlock-highversion-windows-auto-release/unlockFolder/factoryImages/Xiaomi14/images/abl.elf",
+      "size": 241464,
+      "sha256": "d1eae17386be957cac95af3fd22b30c1e5dce8948ddfb33459bd80d967d9cbe8",
+      "crc32": "e59661a1"
+    },
+    {
+      "id": "original-abl-a",
+      "role": "解锁前 abl_a 完整分区备份，仅限本机和当时版本",
+      "path": "D:/download/Mi8g3-unlock-highversion-windows-auto-release/Mi8g3-unlock-highversion-windows-auto-release/backup-houji/abl_a_orig.img",
+      "size": 8388608,
+      "sha256": "862c7ba1572e78d7079822d351f4c2c412eaff9fb878df2600bb8b0790898e32"
+    },
+    {
+      "id": "original-abl-b",
+      "role": "解锁前 abl_b 完整分区备份，仅限本机和当时版本",
+      "path": "D:/download/Mi8g3-unlock-highversion-windows-auto-release/Mi8g3-unlock-highversion-windows-auto-release/backup-houji/abl_b_orig.img",
+      "size": 8388608,
+      "sha256": "674c36cbe4deacbb5cbdf1cf10690599237ee31b0b4ebdbcaa5a6d412d8ef15e"
+    },
+    {
+      "id": "unlock-gpt",
+      "role": "解锁阶段刷入 LUN4 的修改版 GPT",
+      "path": "D:/download/Mi8g3-unlock-highversion-windows-auto-release/Mi8g3-unlock-highversion-windows-auto-release/unlockFolder/unlockGPT/Xiaomi14/unlockgpt_both4.bin",
+      "size": 45056,
+      "sha256": "97607607c2c85fff9157c654b5864fa7d996ea80419232ccc2bb40e96e2703b4"
+    },
+    {
+      "id": "stock-gpt",
+      "role": "解锁后恢复的原版 LUN4 GPT",
+      "path": "D:/download/Mi8g3-unlock-highversion-windows-auto-release/Mi8g3-unlock-highversion-windows-auto-release/unlockFolder/factoryImages/Xiaomi14/images/gpt_both4.bin",
+      "size": 45056,
+      "sha256": "3897e4af06a50a9702009068fc3f17cf1b0a4844407367ecab9dc7df19676154"
+    },
+    {
+      "id": "ennea-boot-image",
+      "role": "fastboot boot 临时加载的 Ennea 镜像，未写入 boot 分区",
+      "path": "D:/download/Mi8g3-unlock-highversion-windows-auto-release/Mi8g3-unlock-highversion-windows-auto-release/8650-Ennea.img",
+      "size": 2039808,
+      "sha256": "64ad3fc3ac2b2e64d17a99c17c2e4de2a1ae0ab24ea0c0bb3091679500a504ab"
+    }
+  ],
+  "observedWholePartitionSha256AfterEngineeringAblWrite": {
+    "abl_a": "7db39d992aa9fb29578ced1b01784ac0217e912271fa203caf033718eaaf9f87",
+    "abl_b": "3a7aed4a2bb07df0b6c9e499d4eaf3d91a4e802e239f2965037573a6e7f7228f"
+  }
+}
